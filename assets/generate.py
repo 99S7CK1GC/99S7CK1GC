@@ -57,7 +57,7 @@ def banner(suffix):
     open(f"assets/banner{suffix}.svg", "w").write("\n".join(s))
 
 def stack(suffix):
-    items = ["C", "C++", "Verilog", "Python", "ESP32", "STM32", "AVR", "FreeRTOS", "OpenGL", "Linux", "Neovim", "PlatformIO"]
+    items = ["C", "C++", "VHDL", "Python", "ESP32", "STM32", "AVR", "FreeRTOS", "OpenGL", "Linux", "Embedded Linux", "IoT", "Neovim", "PlatformIO"]
     cw, pad, gap, h = 8.4, 14, 10, 32
     x, rows, row_w, W = 0, [[]], 0, 860
     for it in items:

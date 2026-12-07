@@ -9,14 +9,14 @@
 
 - Electronics student (IGEE, ex-INELEC) in Béjaïa, Algeria, focused on embedded systems, IoT and low-level programming.
 - I like building things from scratch and understanding how they work under the hood.
-- Currently working on FPGA design (Verilog), RISC-V, emulators and graphics programming. Also curious about reverse engineering.
+- Currently working on FPGA design (VHDL), RISC-V, emulators and graphics programming. Also curious about reverse engineering.
 
 ## Stack
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-    <img src="assets/stack.svg" alt="C, C++, Verilog, Python, ESP32, STM32, AVR, FreeRTOS, OpenGL, Linux, Neovim, PlatformIO" width="860">
+    <img src="assets/stack.svg" alt="C, C++, VHDL, Python, ESP32, STM32, AVR, FreeRTOS, OpenGL, Linux, Embedded Linux, IoT, Neovim, PlatformIO" width="860">
   </picture>
 </div>
 

@@ -1,26 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="74" viewBox="0 0 860 74" role="img" aria-label="Tech stack">
-<rect x="39.2" y="0" width="36.4" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
-<text x="57.4" y="21" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">C</text>
-<rect x="85.6" y="0" width="53.2" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
-<text x="112.2" y="21" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">C++</text>
-<rect x="148.8" y="0" width="86.8" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
-<text x="192.2" y="21" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">Verilog</text>
-<rect x="245.6" y="0" width="78.4" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
-<text x="284.8" y="21" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">Python</text>
-<rect x="334.0" y="0" width="70.0" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
-<text x="369.0" y="21" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">ESP32</text>
-<rect x="414.0" y="0" width="70.0" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
-<text x="449.0" y="21" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">STM32</text>
-<rect x="494.0" y="0" width="53.2" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
-<text x="520.6" y="21" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">AVR</text>
-<rect x="557.2" y="0" width="95.2" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
-<text x="604.8" y="21" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">FreeRTOS</text>
-<rect x="662.4" y="0" width="78.4" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
-<text x="701.6" y="21" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">OpenGL</text>
-<rect x="750.8" y="0" width="70.0" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
-<text x="785.8" y="21" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">Linux</text>
-<rect x="329.8" y="42" width="78.4" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
-<text x="369.0" y="63" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">Neovim</text>
-<rect x="418.2" y="42" width="112.0" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
-<text x="474.2" y="63" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">PlatformIO</text>
+<rect x="51.8" y="0" width="36.4" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
+<text x="70.0" y="21" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">C</text>
+<rect x="98.2" y="0" width="53.2" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
+<text x="124.8" y="21" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">C++</text>
+<rect x="161.4" y="0" width="61.6" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
+<text x="192.2" y="21" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">VHDL</text>
+<rect x="233.0" y="0" width="78.4" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
+<text x="272.2" y="21" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">Python</text>
+<rect x="321.4" y="0" width="70.0" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
+<text x="356.4" y="21" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">ESP32</text>
+<rect x="401.4" y="0" width="70.0" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
+<text x="436.4" y="21" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">STM32</text>
+<rect x="481.4" y="0" width="53.2" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
+<text x="508.0" y="21" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">AVR</text>
+<rect x="544.6" y="0" width="95.2" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
+<text x="592.2" y="21" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">FreeRTOS</text>
+<rect x="649.8" y="0" width="78.4" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
+<text x="689.0" y="21" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">OpenGL</text>
+<rect x="738.2" y="0" width="70.0" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
+<text x="773.2" y="21" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">Linux</text>
+<rect x="220.4" y="42" width="145.6" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
+<text x="293.2" y="63" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">Embedded Linux</text>
+<rect x="376.0" y="42" width="53.2" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
+<text x="402.6" y="63" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">IoT</text>
+<rect x="439.2" y="42" width="78.4" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
+<text x="478.4" y="63" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">Neovim</text>
+<rect x="527.6" y="42" width="112.0" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
+<text x="583.6" y="63" text-anchor="middle" font-family="JetBrains Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" fill="#E6EDF3">PlatformIO</text>
 </svg>
