@@ -19,22 +19,6 @@
 
 ###
 
-<h2 align="center">Selected Projects</h2>
-
-###
-
-| Project | Stack | What it is |
-| --- | --- | --- |
-| [riscv-rv32im-simulator](https://github.com/99S7CK1GC/riscv-rv32im-simulator) | C | RV32IM + Zicsr CPU simulator, ELF32 loader, GDB-style debugger, assembler, Python educational lab |
-| [Game-boy-Emulator-](https://github.com/99S7CK1GC/Game-boy-Emulator-) | C | Game Boy emulator |
-| [esp32-mini-drone-](https://github.com/99S7CK1GC/esp32-mini-drone-) | C++ | ESP32 mini drone |
-| [autonomous-firefighter-robot](https://github.com/99S7CK1GC/autonomous-firefighter-robot) | C++ | Autonomous firefighting robot |
-| [ESP32-Mega-Sumo-Robot](https://github.com/99S7CK1GC/ESP32-Mega-Sumo-Robot) | C++ | ESP32 sumo robot |
-| [SDL2-IoT-DASHBOARD](https://github.com/99S7CK1GC/SDL2-IoT-DASHBOARD) | C / SDL2 | IoT dashboard |
-| [AVR-LCD-Driver](https://github.com/99S7CK1GC/AVR-LCD-Driver-Bare-Metal-HD44780-Interface-) | C | Bare-metal HD44780 LCD driver for AVR |
-
-###
-
 <h2 align="center">My Stats</h2>
 
 ###
