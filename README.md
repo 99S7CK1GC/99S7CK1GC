@@ -14,7 +14,24 @@
 
 - Electronics student passionate about embedded systems, IoT, and low-level programming.\
 - I love building things from scratch and understanding how they actually work under the hood.\
-- Also curious about garphics programming and reverse engineering.\
+- Working on FPGA design (Verilog), RISC-V and emulators, and graphics programming.\
+- Based in Béjaïa, Algeria. IGEE (ex-INELEC).\
+
+###
+
+<h2 align="center">Selected Projects</h2>
+
+###
+
+| Project | Stack | What it is |
+| --- | --- | --- |
+| [riscv-rv32im-simulator](https://github.com/99S7CK1GC/riscv-rv32im-simulator) | C | RV32IM + Zicsr CPU simulator, ELF32 loader, GDB-style debugger, assembler, Python educational lab |
+| [Game-boy-Emulator-](https://github.com/99S7CK1GC/Game-boy-Emulator-) | C | Game Boy emulator |
+| [esp32-mini-drone-](https://github.com/99S7CK1GC/esp32-mini-drone-) | C++ | ESP32 mini drone |
+| [autonomous-firefighter-robot](https://github.com/99S7CK1GC/autonomous-firefighter-robot) | C++ | Autonomous firefighting robot |
+| [ESP32-Mega-Sumo-Robot](https://github.com/99S7CK1GC/ESP32-Mega-Sumo-Robot) | C++ | ESP32 sumo robot |
+| [SDL2-IoT-DASHBOARD](https://github.com/99S7CK1GC/SDL2-IoT-DASHBOARD) | C / SDL2 | IoT dashboard |
+| [AVR-LCD-Driver](https://github.com/99S7CK1GC/AVR-LCD-Driver-Bare-Metal-HD44780-Interface-) | C | Bare-metal HD44780 LCD driver for AVR |
 
 ###
 
@@ -37,6 +54,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/embeddedc/embeddedc-original.svg" height="40" width="52" alt="embeddedc logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-plain.svg" height="40" width="52" alt="cplusplus logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original-wordmark.svg" height="40" width="52" alt="arduino logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/verilog/verilog-original.svg" height="40" width="52" alt="verilog logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" width="52" alt="python logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain.svg" height="40" width="52" alt="git logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" width="52" alt="linux logo"  />
